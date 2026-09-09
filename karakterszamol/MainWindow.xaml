@@ -1,0 +1,19 @@
+﻿<Window x:Class="karakterszamol.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:karakterszamol"
+        mc:Ignorable="d"
+        Title="Karakterszámláló" Height="450" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="Írd be a szöveget:" FontSize="35"/>
+            <TextBox x:Name="TB_szvszamol" Height="300"/>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Karakterek száma:" FontSize="20"/>
+                <TextBlock Text="0" FontSize="20" Foreground="Red" FontWeight="Bold" x:Name="TB_karaszam"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

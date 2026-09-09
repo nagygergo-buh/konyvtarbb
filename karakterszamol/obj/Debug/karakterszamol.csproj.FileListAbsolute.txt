@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol_MarkupCompile.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol_MarkupCompile.lref
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\bin\Debug\karakterszamol.exe.config
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\bin\Debug\karakterszamol.exe
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\bin\Debug\karakterszamol.pdb
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.g.resources
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.Properties.Resources.resources
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.exe
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\karakterszamol\obj\Debug\karakterszamol.pdb

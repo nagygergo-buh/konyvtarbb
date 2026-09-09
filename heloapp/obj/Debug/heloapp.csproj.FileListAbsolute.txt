@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\bin\Debug\heloapp.exe.config
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\bin\Debug\heloapp.exe
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\bin\Debug\heloapp.pdb
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp_MarkupCompile.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp_MarkupCompile.lref
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.g.resources
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.Properties.Resources.resources
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.exe
+C:\Users\tanulo\Desktop\erdekes\dobokocka1.0\heloapp\obj\Debug\heloapp.pdb
