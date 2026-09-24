@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\bin\Debug\karakterszamol2.exe.config
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\bin\Debug\karakterszamol2.exe
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\bin\Debug\karakterszamol2.pdb
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2_MarkupCompile.cache
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2_MarkupCompile.lref
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.g.resources
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.Properties.Resources.resources
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.exe
+C:\Users\tanulo\Desktop\kb\karakterszamol2\karakterszamol2\obj\Debug\karakterszamol2.pdb

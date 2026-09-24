@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\bin\Debug\szambeolvasas.exe.config
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\bin\Debug\szambeolvasas.exe
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\bin\Debug\szambeolvasas.pdb
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\obj\Debug\szambeolvasas.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\obj\Debug\szambeolvasas.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\obj\Debug\szambeolvasas.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\obj\Debug\szambeolvasas.exe
+C:\Users\tanulo\Desktop\kb\adatbekeres\szambeolvasas\obj\Debug\szambeolvasas.pdb

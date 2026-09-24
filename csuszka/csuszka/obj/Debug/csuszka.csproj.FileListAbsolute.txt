@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\bin\Debug\csuszka.exe.config
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\bin\Debug\csuszka.exe
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\bin\Debug\csuszka.pdb
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka_MarkupCompile.cache
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka_MarkupCompile.lref
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.g.resources
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.Properties.Resources.resources
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.exe
+C:\Users\tanulo\Desktop\kb\csuszka\csuszka\obj\Debug\csuszka.pdb

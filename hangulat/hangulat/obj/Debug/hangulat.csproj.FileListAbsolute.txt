@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\bin\Debug\hangulat.exe.config
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\bin\Debug\hangulat.exe
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\bin\Debug\hangulat.pdb
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat_MarkupCompile.cache
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat_MarkupCompile.lref
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.g.resources
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.Properties.Resources.resources
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.exe
+C:\Users\tanulo\Desktop\kb\hangulat\hangulat\obj\Debug\hangulat.pdb

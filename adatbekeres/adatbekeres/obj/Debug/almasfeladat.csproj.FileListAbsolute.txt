@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\bin\Debug\adatbekeres.exe.config
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\bin\Debug\adatbekeres.exe
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\bin\Debug\adatbekeres.pdb
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\obj\Debug\almasfeladat.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\obj\Debug\almasfeladat.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\obj\Debug\almasfeladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\obj\Debug\adatbekeres.exe
+C:\Users\tanulo\Desktop\kb\adatbekeres\adatbekeres\obj\Debug\adatbekeres.pdb

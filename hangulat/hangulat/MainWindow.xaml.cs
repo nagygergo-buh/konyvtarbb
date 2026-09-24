@@ -1,0 +1,38 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+using System.Windows.Media.Imaging;
+
+namespace hangulat
+{
+    /// <summary>
+    /// Interaction logic for MainWindow.xaml
+    /// </summary>
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+            img_kep.Source =new BitmapImage(new Uri("1.png",UriKind.Relative));
+            SL_ertek.Value = 1;
+        }
+
+        private void SL_ertek_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
+        {
+            double ertek = SL_ertek.Value;
+            img_kep.Source = new BitmapImage(new Uri($"{ertek}.png", UriKind.Relative));
+            SL_ertek.Value = 1;
+        }
+    }
+}
