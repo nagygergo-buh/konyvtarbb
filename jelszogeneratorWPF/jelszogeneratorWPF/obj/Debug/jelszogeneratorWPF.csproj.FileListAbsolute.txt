@@ -1,0 +1,16 @@
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\bin\Debug\jelszogeneratorWPF.exe.config
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\bin\Debug\jelszogeneratorWPF.exe
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\bin\Debug\jelszogeneratorWPF.pdb
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\MainWindow.g.cs
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\App.g.cs
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF_MarkupCompile.cache
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF_MarkupCompile.lref
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\MainWindow.baml
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.g.resources
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.Properties.Resources.resources
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.csproj.GenerateResource.cache
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.exe
+C:\Users\tanulo\Desktop\NaG\kb\jelszogeneratorWPF\jelszogeneratorWPF\obj\Debug\jelszogeneratorWPF.pdb

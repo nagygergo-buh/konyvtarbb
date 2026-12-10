@@ -6,3 +6,11 @@ C:\Users\tanulo\Desktop\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzo
 C:\Users\tanulo\Desktop\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.csproj.CoreCompileInputs.cache
 C:\Users\tanulo\Desktop\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.exe
 C:\Users\tanulo\Desktop\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.pdb
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\bin\Debug\dolgozokkonzol.exe.config
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\bin\Debug\dolgozokkonzol.exe
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\bin\Debug\dolgozokkonzol.pdb
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.exe
+C:\Users\tanulo\Desktop\NaG\kb\dolgozokkonzol\dolgozokkonzol\obj\Debug\dolgozokkonzol.pdb

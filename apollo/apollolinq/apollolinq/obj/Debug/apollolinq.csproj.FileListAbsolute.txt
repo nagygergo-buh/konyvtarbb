@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\bin\Debug\apollolinq.exe.config
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\bin\Debug\apollolinq.exe
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\bin\Debug\apollolinq.pdb
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\obj\Debug\apollolinq.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\obj\Debug\apollolinq.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\obj\Debug\apollolinq.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\obj\Debug\apollolinq.exe
+C:\Users\tanulo\Desktop\NaG\kb\apollo\apollolinq\apollolinq\obj\Debug\apollolinq.pdb

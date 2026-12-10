@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\bin\Debug\expedicio.exe.config
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\bin\Debug\expedicio.exe
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\bin\Debug\expedicio.pdb
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\obj\Debug\expedicio.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\obj\Debug\expedicio.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\obj\Debug\expedicio.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\obj\Debug\expedicio.exe
+C:\Users\tanulo\Desktop\NaG\kb\expedicio\expedicio\obj\Debug\expedicio.pdb

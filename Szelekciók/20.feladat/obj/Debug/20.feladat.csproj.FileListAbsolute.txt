@@ -1,8 +1,0 @@
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\bin\Debug\20.feladat.exe.config
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\bin\Debug\20.feladat.exe
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\bin\Debug\20.feladat.pdb
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\obj\Debug\20.feladat.csproj.AssemblyReference.cache
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\obj\Debug\20.feladat.csproj.SuggestedBindingRedirects.cache
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\obj\Debug\20.feladat.csproj.CoreCompileInputs.cache
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\obj\Debug\20.feladat.exe
-C:\Users\tanulo\Desktop\kb\Szelekciók\20.feladat\obj\Debug\20.feladat.pdb

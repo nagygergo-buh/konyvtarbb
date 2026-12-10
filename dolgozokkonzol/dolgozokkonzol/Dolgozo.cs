@@ -8,7 +8,7 @@ namespace dolgozokkonzol
 {
     internal class Dolgozo
     {
-        public Dolgozo(byte azonosito, string nev, string anyjaneve, string telepules, string cim, int fizetes, int jutalom, DateTime belepes, DateTime születes, string születes_helye)
+        public Dolgozo(int azonosito, string nev, string anyjaneve, string telepules, string cim, int fizetes, int jutalom, DateTime belepes, DateTime szuletes, string szuletes_helye)
         {
             Azonosito = azonosito;
             Nev = nev;
@@ -18,12 +18,12 @@ namespace dolgozokkonzol
             Fizetes = fizetes;
             Jutalom = jutalom;
             Belepes = belepes;
-            Születes = születes;
-            Születes_helye = születes_helye;
+            Szuletes = szuletes;
+            Szuletes_helye = szuletes_helye;
         }
 
         //Azonosító;Név;Anyjaneve;Település;Cím;Fizetés;Jutalom;Belépés;Születés;Születés helye
-        public byte Azonosito { get; set; }
+        public int Azonosito { get; set; }
         public string Nev { get; set; }
         public string Anyjaneve { get; set; }
         public string Telepules { get; set; }
@@ -31,7 +31,7 @@ namespace dolgozokkonzol
         public int Fizetes { get; set; }
         public int Jutalom { get; set; }
         public DateTime Belepes { get; set; }
-        public DateTime Születes { get; set; }
-        public string Születes_helye { get; set; }
+        public DateTime Szuletes { get; set; }
+        public string Szuletes_helye { get; set; }
     }
 }

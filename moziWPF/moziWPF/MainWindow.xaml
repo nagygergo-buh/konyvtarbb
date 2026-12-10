@@ -1,0 +1,48 @@
+﻿<Window x:Class="moziWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:moziWPF"
+        mc:Ignorable="d"
+        Title="Mozi alkalmazás" MinHeight="500" Height="450" MinWidth="900" Width="800" WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="350"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <!--bal oldal-->
+        <StackPanel Grid.Column="0" Orientation="Vertical">
+            <Label Content="Cím:" FontSize="15" Margin="2" FontWeight="DemiBold"/>
+            <TextBox x:Name="TB_cim" Margin="2"/>
+            <Label Content="Hossz(perc):" FontSize="15" Margin="2" FontWeight="DemiBold"/>
+            <TextBox x:Name="TB_hossz" Margin="2"/>
+            <Label Content="Korhatár:" FontSize="15" Margin="2" FontWeight="DemiBold"/>
+            <ComboBox x:Name="CB_korhatar" Margin="2"/>
+            <Label Content="Műfaj:" FontSize="15" Margin="2" FontWeight="DemiBold"/>
+            <ComboBox x:Name="CB_mufaj" Margin="2"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="BT_hozzaad" Margin="4" Width="100" Content="Hozzáadás" FontSize="15" FontWeight="DemiBold" Click="BT_hozzaad_Click"/>
+                <Button x:Name="BT_modosit" Margin="4" Width="100" Content="Módosítás" FontSize="15" FontWeight="DemiBold" Click="BT_modosit_Click"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="BT_torol" Margin="4" Width="100" Content="Törlés" FontSize="15" FontWeight="DemiBold" Click="BT_torol_Click"/>
+                <Button x:Name="BT_frissit" Margin="4" Width="100" Content="Frissítés" FontSize="15" FontWeight="DemiBold" Click="BT_frissit_Click"/>
+            </StackPanel>
+            <StackPanel Orientation="Vertical" Margin="0 5 0 0">
+                <Separator Margin="0 10 0 10"/>
+                <Label Content="Szűrés korhatár szerint:" FontWeight="Bold" FontSize="15"/>
+                <RadioButton x:Name="RB_osszes" Content="Összes" GroupName="korhatar" FontSize="15" VerticalContentAlignment="Center" FontWeight="DemiBold" Checked="RB_osszes_Checked"/>
+                <RadioButton x:Name="RB_kn" Content="KN" GroupName="korhatar" FontSize="15" VerticalContentAlignment="Center" FontWeight="DemiBold" Checked="RB_osszes_Checked"/>
+                <RadioButton x:Name="RB_tizkett" Content="12" GroupName="korhatar" FontSize="15" VerticalContentAlignment="Center" FontWeight="DemiBold" Checked="RB_osszes_Checked"/>
+                <RadioButton x:Name="RB_tizhat" Content="16" GroupName="korhatar" FontSize="15" VerticalContentAlignment="Center" FontWeight="DemiBold" Checked="RB_osszes_Checked"/>
+                <RadioButton x:Name="RB_tiznyolc" Content="18" GroupName="korhatar" FontSize="15" VerticalContentAlignment="Center" FontWeight="DemiBold" Checked="RB_osszes_Checked"/>
+                
+                
+            </StackPanel>
+        </StackPanel>
+       <!--jobb-->
+        <DataGrid x:Name="DG_filmek" Grid.Column="1" Margin="5" SelectionChanged="DG_filmek_SelectionChanged"/>
+        
+    </Grid>
+</Window>

@@ -1,0 +1,13 @@
+Küldetés;Indítás dátuma;Fő cél;Eredmény;Legénység
+Apollo 1;1967.február.21.;Első emberes repülés, földi teszt;Sikertelen;Virgil 'Gus' Grissom, Edward White, Roger B. Chaffee
+Apollo 7;1968.október.11.;Parancsnoki modul első emberes tesztje Föld körül;Sikeres;Walter Schirra, Donn Eisele, Walter Cunningham
+Apollo 8;1968.december.21.;Első emberes holdkerülés;Sikeres;Frank Borman, James Lovell, William Anders
+Apollo 9;1969.március.3.;Holdkomp tesztelése Föld körül;Sikeres;James McDivitt, David Scott, Russell Schweickart
+Apollo 10;1969.május.18.;Holdkomp teljes tesztje holdpályán;Sikeres;Thomas Stafford, John Young, Eugene Cernan
+Apollo 11;1969.július.16.;Első emberes holdraszállás;Sikeres;Neil Armstrong, Buzz Aldrin, Michael Collins
+Apollo 12;1969.november.14.;Pontos holdraszállás és tudományos kísérletek;Sikeres;Charles Conrad, Alan Bean, Richard Gordon
+Apollo 13;1970.április.11.;Holdraszállás terve;Sikertelen;James Lovell, Jack Swigert, Fred Haise
+Apollo 14;1971.január.31.;Holdraszállás és geológiai vizsgálatok;Sikeres;Alan Shepard, Edgar Mitchell, Stuart Roosa
+Apollo 15;1971.július.26.;Holdjáró első használata;Sikeres;David Scott, James Irwin, Alfred Worden
+Apollo 16;1972.április.16.;Hold felszínének geológiai kutatása;Sikeres;John Young, Charles Duke, Thomas Mattingly
+Apollo 17;1972.december.7.;Utolsó holdraszállás, tudományos kísérletek;Sikeres;Eugene Cernan, Harrison Schmitt, Ronald Evans
